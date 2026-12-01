@@ -1,0 +1,20 @@
+FONTLOG for Kobza Mono
+======================
+
+This file records the history of Kobza Mono, as the SIL Open Font License recommends.
+
+Basic font information
+----------------------
+Kobza Mono is a monospaced programming and terminal font with full Ukrainian Cyrillic. It is a Modified
+Version of Envy Code R by Damien Guard (https://github.com/damieng/envy-code-r), released under the SIL
+Open Font License 1.1. The Latin, digits and symbols come from Envy Code R; the Cyrillic was added in the
+same construction. "Envy Code R" is a Reserved Font Name of the original and is not used by this font.
+
+ChangeLog
+---------
+2026-12-02  Project started: Cyrillic (Ukrainian first, then the rest of U+0400-U+045F) added to the
+            Regular, Bold and Italic styles.
+
+Acknowledgements
+----------------
+Damien Guard, for Envy Code R and for releasing its sources under the OFL.
