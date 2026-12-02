@@ -23,20 +23,21 @@ Kobza Mono виріс з [Envy Code R](https://github.com/damieng/envy-code-r) �
 
 ## Встановлення
 
-Файли лежать у `fonts/ttf/` (для системи) і `fonts/webfonts/` (woff2 для сайтів).
+Файли лежать у `fonts/ttf/` (для системи), `fonts/nerd/` (з піктограмами Nerd Fonts для терміналу) і
+`fonts/webfonts/` (woff2 для сайтів).
 
 - **macOS:** відкрийте `.ttf` і натисніть «Встановити», або скопіюйте файли в `~/Library/Fonts/`.
 - **Linux:** скопіюйте в `~/.local/share/fonts/` і виконайте `fc-cache -f`.
 - **Windows:** правою кнопкою по файлу, «Встановити для всіх користувачів».
 
-Ghostty:
+Ghostty, з піктограмами для prompt і файлових менеджерів (версія з `fonts/nerd/`):
 
 ```
-font-family = Kobza Mono
+font-family = KobzaMono Nerd Font Mono
 ```
 
-Якщо ви вже користуєтеся Envy Code R з піктограмами Nerd Fonts, Kobza Mono можна додати другим рядком: Ghostty
-візьме з нього лише кириличні літери, яких бракує в першому шрифті.
+Без піктограм: `font-family = Kobza Mono`. Якщо ви вже користуєтеся Envy Code R з піктограмами Nerd Fonts,
+Kobza Mono можна додати другим рядком: Ghostty візьме з нього лише кириличні літери, яких бракує в першому шрифті.
 
 ```
 font-family = EnvyCodeR Nerd Font
@@ -58,7 +59,9 @@ scripts/build.sh
 Скрипт створює віртуальне середовище Python у `.venv`, збирає шрифти з `sources/*.ufo` у `fonts/`, перевіряє,
 що всі знаки на місці й однакової ширини (`scripts/check.py`), і малює зразки (`scripts/specimen.py`). Кирилиця
 описана кодом у `scripts/cyrillic.py`: кожна літера складається з тих самих штрихів, що й латиниця оригіналу.
-Версія з піктограмами Nerd Fonts збирається, якщо встановлено `fontforge` (`brew install fontforge`).
+Версія з піктограмами Nerd Fonts збирається, якщо встановлено `fontforge` (`brew install fontforge`):
+скрипт завантажує [font-patcher](https://github.com/ryanoasis/nerd-fonts) і додає всі набори піктограм
+однієї ширини зі знаком. Піктограми мають власні вільні ліцензії, перелічені в репозиторії Nerd Fonts.
 
 ## Ліцензія
 
@@ -73,8 +76,8 @@ scripts/build.sh
 Kobza Mono is a monospaced coding and terminal font with full Ukrainian Cyrillic. It is a Modified Version of
 [Envy Code R](https://github.com/damieng/envy-code-r) by Damien Guard, which never had Cyrillic. The Latin,
 digits and symbols are the original's; the Cyrillic (Ukrainian plus the rest of U+0400–U+045F) is drawn in the
-same construction. Regular, Bold and Italic with true italic Cyrillic forms; TTF in `fonts/ttf/`, WOFF2 in
-`fonts/webfonts/`. Build from source with `scripts/build.sh`.
+same construction. Regular, Bold and Italic with true italic Cyrillic forms; TTF in `fonts/ttf/`, Nerd Font
+Mono variants with icons in `fonts/nerd/`, WOFF2 in `fonts/webfonts/`. Build from source with `scripts/build.sh`.
 
 Licensed under the [SIL Open Font License 1.1](OFL.txt). "Envy Code R" is a Reserved Font Name of the original
 and is not used by this font. Thanks to Damien Guard for releasing Envy Code R's sources under the OFL.
