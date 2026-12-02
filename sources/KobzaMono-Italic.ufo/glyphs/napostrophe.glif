@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="napostrophe" format="2">
+  <advance width="1100"/>
+  <unicode hex="0149"/>
+  <outline>
+    <component base="n"/>
+    <component base="comma" xScale="0.9541015625" xOffset="379" yOffset="1343"/>
+  </outline>
+</glyph>

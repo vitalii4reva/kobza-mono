@@ -14,6 +14,7 @@ ChangeLog
 ---------
 2026-12-02  Project started: Cyrillic (Ukrainian first, then the rest of U+0400-U+045F) added to the
             Regular, Bold and Italic styles.
+2026-12-02  Bold lowercase zhe: thinner arms so the middle stem reads and it is not taken for x at 14 px.
 
 Acknowledgements
 ----------------

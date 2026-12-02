@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslashacute" format="2">
+  <advance width="1100"/>
+  <unicode hex="01FE"/>
+  <outline>
+    <component base="acute" xOffset="158" yOffset="316"/>
+    <component base="oslash" xScale="0.98016357421875" yScale="1.28570556640625" xOffset="11"/>
+  </outline>
+</glyph>

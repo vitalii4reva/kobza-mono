@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lcaron" format="2">
+  <advance width="1100"/>
+  <unicode hex="013D"/>
+  <outline>
+    <component base="L" xOffset="119"/>
+    <component base="comma" xScale="0.9541015625" yScale="1.003173828125" xOffset="458" yOffset="1579"/>
+  </outline>
+</glyph>
